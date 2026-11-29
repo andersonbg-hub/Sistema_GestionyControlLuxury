@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+/.vercel/
+
+# Artefactos generados por Flutter, Gradle y los IDE.
+luxury-flutter-fuente/.dart_tool/
+luxury-flutter-fuente/build/
+luxury-flutter-fuente/android/.gradle/
+luxury-flutter-fuente/.idea/
+build/
+.dart_tool/
+.gradle/
+.idea/
